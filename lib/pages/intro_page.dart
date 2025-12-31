@@ -18,15 +18,15 @@ class IntroPage extends StatelessWidget {
           children: [
             //Icon
             Icon(
-              Icons.shopping_bag,
-              size: 75,
-              color: Theme.of(context).colorScheme.inversePrimary,
-            ),
+            Icons.storefront,
+            size: 72,
+            color: Theme.of(context).colorScheme.inversePrimary,
+          ),
 
             //Title
             const SizedBox(height: 10),
             Text(
-              'Minimal Shop',
+              'Mini Mart',
               style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
             ),
 
